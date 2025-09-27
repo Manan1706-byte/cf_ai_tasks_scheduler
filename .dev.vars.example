@@ -1,0 +1,5 @@
+# Using Cloudflare Workers AI with Llama 3.3 70B Instruct
+# No API keys needed - AI binding is configured in wrangler.jsonc
+
+# Optional - Cloudflare AI Gateway https://developers.cloudflare.com/ai-gateway/
+# GATEWAY_BASE_URL=https://gateway.ai.cloudflare.com/v1/..
